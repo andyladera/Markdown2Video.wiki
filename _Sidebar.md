@@ -1,6 +1,7 @@
 ### 📚 Documentación
 
 - [Inicio](Home)
+- [Introducción](Introducción)
 - [Instalación](Instalación)
 - [Estándares de Programación](Estandares-de-Programacion)
 - [Guía de Usuario](Guia-de-Usuario)
